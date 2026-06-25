@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Details</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .track-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #222;
+        }
+        .track-table th, .track-table td {
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: left;
+        }
+        .track-table th {
+            background-color: #00ff00;
+            color: #000;
+        }
+        .track-table tr:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Track Specifications</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="details.html">Track Details</a>
+        <a href="significance.html">Significance</a>
+        <a href="contact.html">Book Track Day</a>
+    </nav>
+
+    <main>
+        <h2>Comparing the Layouts</h2>
+        <p>The Nürburgring is not just one track. It consist of multiple layouts that can be combined depending on the event.</p>
+
+        <table class="track-table">
+            <thead>
+                <tr>
+                    <th>Circuit Name</th>
+                    <th>Length (km)</th>
+                    <th>Corners</th>
+                    <th>Primary Use</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Nordschleife (North Loop)</td>
+                    <td>20.83 km</td>
+                    <td>73 (33 left, 40 right)</td>
+                    <td>Tourist drives, Industry testing, Endurance racing</td>
+                </tr>
+                <tr>
+                    <td>GP-Strecke (Grand Prix Track)</td>
+                    <td>5.14 km</td>
+                    <td>16</td>
+                    <td>Formula 1, GT World Challenge, DTM</td>
+                </tr>
+                <tr>
+                    <td>Gesamtstrecke (Combined)</td>
+                    <td>25.37 km</td>
+                    <td>89</td>
+                    <td>Nürburgring 24 Hours (N24)</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nürburgring Educational Project. Student Assignment 1.</p>
+    </footer>
+    
+</body>
+</html>
